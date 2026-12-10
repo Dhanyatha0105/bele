@@ -60,7 +60,7 @@ Every step is an event in an append-only case file. Kill the server mid-case and
 | Speed (M4, local) | API steps p95 ≤ 27 ms. Chronos-2: 35 ms per mandi, 7 s one-time model load | `P-latency_20261209-203956.json` |
 | Tests | 124 passing: money conservation (400 random cases), six approval gates, role keys and one-time code, restart resume, privacy canary over buyer responses, the Cafe's view and logs, every crop end to end, truck sharing, the village load, stale offers, the passbook and its sharing, an advance repaid first, the supply calendar, buyer standing and cooling-off, the last look as a beat, the gate tolerance | `uv run pytest -q` |
 
-See [docs/SCENARIOS.md](docs/SCENARIOS.md) for every scenario, [docs/PARAMETERS.md](docs/PARAMETERS.md) for every number in the product and where it comes from, [docs/BUSINESS.md](docs/BUSINESS.md) for the model, [evidence/README.md](evidence/README.md) for which file each result is read from, and `docs/superseded/` for the working logs (claims ledger, gaps, review fixes).
+See [docs/SCENARIOS.md](docs/SCENARIOS.md) for every scenario, [docs/PARAMETERS.md](docs/PARAMETERS.md) for every number in the product and where it comes from, [docs/BUSINESS.md](docs/BUSINESS.md) for the model, [evidence/README.md](evidence/README.md) for which file each result is read from. 
 
 ## Layout
 
